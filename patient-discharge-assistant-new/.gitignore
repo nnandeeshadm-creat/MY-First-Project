@@ -1,0 +1,93 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads and Data
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+backend/app/data/vector_store/*
+!backend/app/data/vector_store/.gitkeep
+backend/data/vector_store/*
+!backend/data/vector_store/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+frontend/build/
+frontend/dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary files
+*.tmp
+*.temp
+
+# Python virtual environments
+**/.venv/
+**/venv/
+
+# Python cache files
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private patient documents
+backend/data/vector_store/raw_docs/
+**/uploads/
+
+# Generated vector indexes
+backend/index.faiss
+backend/index.pkl
